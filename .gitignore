@@ -1,0 +1,24 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Releases and signing: the Sparkle private key must never be committed
+releases/
+*.zip
+*.dmg
+sparkle_private_key*
+*.p12
+
+# macOS
+.DS_Store
+
+# Coverage data left behind by test runs
+*.profraw
